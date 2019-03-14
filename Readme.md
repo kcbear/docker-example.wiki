@@ -9,11 +9,11 @@ Cheat sheet:
 
    * docker build  -t myorg/myapp .
    * docker run -p 8080:8080 myorg/myapp 
- * * http://localhost:8080/accounts/ will redirect to the webapp 8080, no surprise
+   * * http://localhost:8080/accounts/ will redirect to the webapp 8080, no surprise
    * docker run -p 8080:8081 myorg/myapp 
-* * this won't work
+   * * this won't work
    * docker run -p 7070:8080 myorg/myapp 
-* * Interesting, http://localhost:7070/accounts/ will redirect to the webapp 8080
+   * * Interesting, http://localhost:7070/accounts/ will redirect to the webapp 8080
 
 
 
