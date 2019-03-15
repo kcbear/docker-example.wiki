@@ -5,6 +5,11 @@ https://docs.docker.com/docker-for-mac/install/
 A spring-boot rest service project is used for this docker POC, check the README.txt to build the gradle project.
 Basically, I am following the spring documentation, https://github.com/spring-guides/top-spring-boot-docker
 
+This gradle plugin is handy to manage docker tasks, reference:  https://plugins.gradle.org/plugin/com.palantir.docker
+
+
+
+
 Cheat sheet:
 
    * docker build  -t myorg/myapp .
