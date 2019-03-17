@@ -14,19 +14,16 @@ CONTAINER ID        IMAGE                            COMMAND                  CR
 da753324fc26        kcbear/spring-boot-rest:latest   "java -cp app:app/li…"   4 minutes ago       Up 4 minutes                            spring-boot-docker_web.1.w68mibmwafyrluf7sflb099vb
 
 6. to debug, from the startup log, it is extremely slow to boot up the application (0.5 CPU/500M):
+curl -4 http://localhost:8080/accounts/
+
 **docker logs da753324fc26**
+* docker logs 615877968aac | grep -i 'listing accounts'
+* * 2019-03-17 11:03:48 INFO  p.a.web.controller.AccountController - Received listing accounts request
+* * 2019-03-17 11:04:08 INFO  p.a.web.controller.AccountController - Received listing accounts request
+* * 2019-03-17 11:05:05 INFO  p.a.web.controller.AccountController - Received listing accounts request
 
-2019-03-17 10:51:20 INFO  poc.app.Application - Starting Application on da753324fc26 with PID 1 (/app started by root in /)
-
-...
-
-2019-03-17 10:55:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
-
-...
-
-2019-03-17 11:01:23 INFO  o.s.web.context.ContextLoader - Root WebApplicationContext: initialization completed in 16959 ms
-
-...
+* docker logs e388fb1335d7 | grep -i 'listing accounts'
+* * 2019-03-17 11:05:11 INFO  p.a.web.controller.AccountController - Received listing accounts request
 
 6. to tear down: 
 **docker stack rm spring-boot-docker**
