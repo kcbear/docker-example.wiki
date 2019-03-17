@@ -1,3 +1,5 @@
+This document is not showing every steps of docker commands, it expects the reader with basic knowledge docker commands and architecture(image/container/service)
+
 Installation of docker is simple as official documentation:
 
 https://docs.docker.com/docker-for-mac/install/
@@ -18,7 +20,7 @@ To summarise, from building a docker image to publish:
 2. use command, `docker build -t` 
 3. tag your image, `docker tag` 
 4. push tagged image to user repo, `docker push`
-5. to run a docker container with a remote docker image, `docker run -p 4000:80 username/repository:tag`
+5. to run a docker container with a remote docker image, `docker run -p 8080:8080 kcbear/spring-boot-rest`
 
 
 Cheat sheet:
@@ -37,6 +39,12 @@ Cheat sheet:
    * Then publish it:
    * * docker push `username`/`repository`:`tag`
    * * docker push kcbear/spring-boot-rest:latest
+   * To run a remote image:
+   * * docker run -p 8080:8080 kcbear/spring-boot-rest
+   * To pull the remote docker image (if you decide not running directly from a remote repo)
+   * * docker pull kcbear/spring-boot-rest
 
-
+   * Docker housekeeping, reference: https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/
+   * * docker system prune
+   * * docker images/docker images rm `image id` -f
 
