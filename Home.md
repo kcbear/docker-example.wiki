@@ -1,4 +1,4 @@
-As simple as official documentation:
+Installation of docker is simple as official documentation:
 
 https://docs.docker.com/docker-for-mac/install/
 
