@@ -12,15 +12,31 @@ Benefit of Palantir:
 2. multiple layers of cachable application dependencies to speed up docker image build
 3. it is no longer a fat jar and you will have to define clearly about the main class to bootstrap
 
+
+To summarise, from building a docker image to publish:
+1. make the DockerFile
+2. use command, `docker build -t` 
+3. tag your image, `docker tag` 
+4. push tagged image to user repo, `docker push`
+5. remote docker image is accessible via command, `docker run -p 4000:80 username/repository:tag`
+
+
 Cheat sheet:
 
-   * docker build  -t myorg/myapp .
-   * docker run -p 8080:8080 myorg/myapp 
+   * docker build -t poc/spring-boot-rest .
+   * docker run -p 8080:8080 poc/spring-boot-rest 
    * * http://localhost:8080/accounts/ will redirect to the webapp 8080, no surprise
-   * docker run -p 8080:8081 myorg/myapp 
+   * docker run -p 8080:8081 poc/spring-boot-rest
    * * this won't work, as the 
-   * docker run -p 7070:8080 myorg/myapp 
+   * docker run -p 7070:8080 poc/spring-boot-rest
    * * Interesting, http://localhost:7070/accounts/ will redirect to the webapp 8080
+
+   * To share your docker image, first tag it:
+   * * docker tag <image> <username>/<repository>:<tag>
+   * * docker tag poc/spring-boot-rest kcbear/spring-boot-rest:latest
+   * Then publish it:
+   * * docker push <username>/<repository>:<tag>
+   * * docker push kcbear/spring-boot-rest:latest
 
 
 
