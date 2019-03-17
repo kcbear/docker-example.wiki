@@ -32,10 +32,10 @@ Cheat sheet:
    * * Interesting, http://localhost:7070/accounts/ will redirect to the webapp 8080
 
    * To share your docker image, first tag it:
-   * * docker tag <image> <username>/<repository>:<tag>
+   * * docker tag `image` `username`/`repository`:`tag`
    * * docker tag poc/spring-boot-rest kcbear/spring-boot-rest:latest
    * Then publish it:
-   * * docker push <username>/<repository>:<tag>
+   * * docker push `username`/`repository`:`tag`
    * * docker push kcbear/spring-boot-rest:latest
 
 
