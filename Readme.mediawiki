@@ -18,7 +18,7 @@ To summarise, from building a docker image to publish:
 2. use command, `docker build -t` 
 3. tag your image, `docker tag` 
 4. push tagged image to user repo, `docker push`
-5. remote docker image is accessible via command, `docker run -p 4000:80 username/repository:tag`
+5. to run a docker container with a remote docker image, `docker run -p 4000:80 username/repository:tag`
 
 
 Cheat sheet:
