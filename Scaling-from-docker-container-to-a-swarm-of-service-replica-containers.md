@@ -26,4 +26,5 @@ curl -4 http://localhost:8080/accounts/
 * * 2019-03-17 11:05:11 INFO  p.a.web.controller.AccountController - Received listing accounts request
 
 6. to tear down: 
-**docker stack rm spring-boot-docker**/**docker swarm leave -f**
+* docker stack rm spring-boot-docker
+* docker swarm leave -f
