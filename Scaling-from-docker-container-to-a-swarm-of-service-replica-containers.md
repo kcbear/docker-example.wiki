@@ -5,13 +5,13 @@
 3. stack deploy -c docker-compose.yml spring-boot-docker
 4. **docker service ls**
 
-ID                  NAME                     MODE                REPLICAS            IMAGE                            PORTS
-jyqr5k88p5ox        spring-boot-docker_web   replicated          5/5                 kcbear/spring-boot-rest:latest   *:8080->8080/tcp
+6461wpngnx72        spring-boot-docker_web   replicated          2/2                 kcbear/spring-boot-rest:latest   *:8080->8080/tcp
 
-5. **docker container ls**
+5. **docker container ls -q**
 
-CONTAINER ID        IMAGE                            COMMAND                  CREATED             STATUS              PORTS               NAMES
-da753324fc26        kcbear/spring-boot-rest:latest   "java -cp app:app/li…"   4 minutes ago       Up 4 minutes                            spring-boot-docker_web.1.w68mibmwafyrluf7sflb099vb
+615877968aac
+
+e388fb1335d7
 
 6. to debug, from the startup log, it is extremely slow to boot up the application (0.5 CPU/500M):
 curl -4 http://localhost:8080/accounts/
