@@ -46,5 +46,5 @@ Cheat sheet:
 
    * Docker housekeeping, reference: https://linuxize.com/post/how-to-remove-docker-images-containers-volumes-and-networks/
    * * docker system prune
-   * * docker images/docker images rm `image id` -f
+   * * docker images/docker image rm `image id` -f
 
