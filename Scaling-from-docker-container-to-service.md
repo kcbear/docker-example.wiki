@@ -16,18 +16,7 @@ da753324fc26        kcbear/spring-boot-rest:latest   "java -cp app:app/li…"   
 6. to debug, from the startup log, it is extremely slow to boot up the application:
 192-168-1-4:docker-example hwchan$ docker logs da753324fc26
 
-  .   ____          _            __ _ _
- /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
-( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
- \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
-  '  |____| .__|_| |_|_| |_\__, | / / / /
- =========|_|==============|___/=/_/_/_/
- :: Spring Boot ::        (v2.0.5.RELEASE)
-
-2019-03-17 10:51:20 INFO  poc.app.Application - Starting Application on da753324fc26 with PID 1 (/app started by root in /)
-2019-03-17 10:51:21 INFO  poc.app.Application - No active profile set, falling back to default profiles: default
-2019-03-17 10:51:24 INFO  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Refreshing org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@12b0404f: startup date [Sun Mar 17 10:51:24 GMT 2019]; root of context hierarchy
-2019-03-17 10:53:57 INFO  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$b179ab0f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2019-03-17 10:51:20 INFO  poc.app.Application - Starting Application on da753324fc26 with PID 1 (/app started by root in /)...
 2019-03-17 10:55:16 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
 2019-03-17 10:55:19 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
 2019-03-17 10:55:19 INFO  o.a.catalina.core.StandardEngine - Starting Servlet Engine: Apache Tomcat/8.5.34
